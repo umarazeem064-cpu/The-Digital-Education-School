@@ -1,0 +1,6 @@
+{
+  "name": "The Digital Education School System Burewala",
+  "description": "Official portal for The Digital Education School System Burewala — Montessori to Matric & O-Levels preparation at 90 Arabia Islamia Rd, D Block, Burewala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
